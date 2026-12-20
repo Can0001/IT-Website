@@ -212,6 +212,8 @@ header {
     left: 50%;
     transform: translateX(-50%);
     width: 60%;
+    max-height: calc(50vh - 3.5rem);
+    overflow-y: auto;
     list-style: none;
     background-color: #fff;
     border-radius: 15px;
