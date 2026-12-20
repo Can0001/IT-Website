@@ -478,7 +478,7 @@ footer .social-media .social-icon:active {
 
     section#home {
         padding: 0 2rem;
-        height: calc(100vh - 60px);
+        min-height: calc(100vh - 60px);
         display: flex;
         flex-direction: column;
         justify-content: center;
