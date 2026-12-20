@@ -52,7 +52,7 @@ const sitePages = [
 ];
 
 function normalizeText(text) {
-    return text.toLocaleLowerCase('tr').replace(/\s+/g, ' ');
+    return text.toLocaleLowerCase('tr').replace(/ı/g, 'i').replace(/\s+/g, ' ');
 }
 
 function showSearchMessage(message) {
